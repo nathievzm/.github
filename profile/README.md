@@ -84,3 +84,15 @@ feel free to reach out if you want to talk about code, architectures, or share i
     <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-ffc4e9?style=for-the-badge&logo=linkedin&logoColor=332033" alt="linkedin" />
   </a>
 </div>
+
+<!-- ## 💖 support my work ✨
+
+if my projects or open-source contributions have helped you, consider supporting me! 🥺🩷 your support helps me dedicate more time to creating clean, aesthetic, and awesome software solutions for everyone! 💻✨
+
+<div align="center">
+  <a href="https://nathie.notion.site/support-my-work-xxxx" target="_blank">
+    <img src="https://img.shields.io/badge/💖_support_my_work-ffc4e9?style=for-the-badge&logoColor=332033" alt="support my work" />
+  </a>
+</div>
+
+*thank you so much for your support, it really means the world to me! 🌸* -->
