@@ -23,8 +23,8 @@ i am a computer engineer and product portfolio leader passionate about creating 
 ## 📊 my github stats ✨
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=nathievzm&show_icons=true&bg_color=45,fda1ff,ffc4e9&title_color=332033&text_color=332033&icon_color=332033&border_color=ffc4e9&border_radius=20&card_width=480" height="165" alt="my github stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nathievzm&layout=compact&bg_color=45,fda1ff,ffc4e9&title_color=332033&text_color=332033&icon_color=332033&border_color=ffc4e9&border_radius=20&card_width=405" height="165" alt="my top languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=nathievzm&show_icons=true&bg_color=45,fda1ff,ffc4e9&title_color=332033&text_color=332033&icon_color=332033&border_color=ffc4e9&border_radius=20&card_width=480" height="165" alt="my github stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=nathievzm&layout=compact&bg_color=45,fda1ff,ffc4e9&title_color=332033&text_color=332033&icon_color=332033&border_color=ffc4e9&border_radius=20&card_width=405" height="165" alt="my top languages" />
 </div>
 
 ## 🎀 my tech stack
@@ -72,15 +72,9 @@ i am a computer engineer and product portfolio leader passionate about creating 
   <img src="https://img.shields.io/badge/Postman-ffc4e9?style=for-the-badge&logo=postman&logoColor=332033" alt="postman" />
 </div>
 
-## 🎮 out of the terminal
-
-- 🎧 you will probably find me coding while listening to alt-rock, k-pop, or some relaxing nature sounds.
-- 👾 huge pc gamer! when i'm not writing code, i'm usually playing overwatch, marvel rivals, pools or lies of p on my pc.
-- 📍 based in sunny maracaibo, venezuela ☀️
-
 ## 💌 let's connect!
 
-feel free to reach out if you want to talk about code, architectures, or just share gaming tips! 💖✨
+feel free to reach out if you want to talk about code, architectures, or share ideas on building amazing products! 💖✨
 
 <div align="center">
   <a href="mailto:nathievzm.dev@gmail.com" target="_blank">
