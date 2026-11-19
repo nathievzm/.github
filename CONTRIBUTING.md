@@ -30,7 +30,7 @@ Ready to get your hands dirty? Follow these steps to get the environment running
 
 ```bash
 # clone your fork (replace <repository-name> with the actual project name)
-git clone [https://github.com/nathievzm/](https://github.com/nathievzm/)<repository-name>.git
+git clone https://github.com/nathievzm/<repository-name>.git
 
 # navigate to the project directory
 cd <repository-name>
