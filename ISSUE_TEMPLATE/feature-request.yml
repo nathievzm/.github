@@ -1,5 +1,5 @@
 name: "✨ feature request"
-description: "suggest an idea for this project to make it even more awesome"
+description: "suggest a new idea or improvement for this project"
 title: "feature: <short description>"
 labels: ["enhancement"]
 
@@ -29,7 +29,7 @@ body:
     id: "additional-context"
     attributes:
       label: "➕ additional context"
-      description: "add any other context or screenshots about the feature request here!"
+      description: "add any other context or screenshots about the feature request here"
 
   - type: "checkboxes"
     id: "code-of-conduct"

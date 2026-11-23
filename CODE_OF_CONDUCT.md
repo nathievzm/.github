@@ -1,11 +1,8 @@
 # 💖 contributor covenant code of conduct
 
-## 🎀 welcome to my digital space!
+## 🎀 welcome
 
-Welcome to my open source community! 💖 I am so incredibly happy to have you here. Building software is a dream, and my
-absolute goal is for all my repositories to feel like a super safe, collaborative, and welcoming digital home for every
-developer. Before we jump into the code and start cooking together, please take a little moment to read my house
-rules. Let's treat each other with kindness, respect, and build something awesome! ✨
+Welcome to my open-source projects 🩷 My goal is for every repository here to be a safe, welcoming, and collaborative space. Before contributing, please take a moment to read these guidelines so we can work together with kindness and respect.
 
 ## 🤝 my pledge
 
@@ -23,7 +20,7 @@ While acknowledging differences in social norms, I ask that everyone strives to 
 behavior. I also understand that words and actions may be interpreted differently than intended based on culture,
 background, or native language.
 
-With these considerations in mind, we agree to behave mindfully toward each other and act in ways that center my shared
+With these considerations in mind, we agree to behave mindfully toward each other and act in ways that center our shared
 values, including:
 
 - Respecting the purpose of my community, my activities, and my ways of gathering.

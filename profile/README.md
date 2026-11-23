@@ -8,14 +8,14 @@
 
 # 🎀 hi, i'm nathie! 🌷
 
-nice to meet you! welcome to my profile! 🩷
+nice to meet you, welcome to my profile 🩷
 
 i am a technical product lead & senior frontend engineer (computer engineer) passionate about creating clean, aesthetic software solutions and scalable design systems 🩷 my absolute goal is to build tools and interfaces that not only work seamlessly under the hood, but also deliver a beautiful and frictionless experience 💻✨
 
 ## 👩🏻‍💻 about me
 
 - 💼 currently leading engineering delivery across 4 platforms as **it portfolio leader** at **chicks gold inc.**
-- 🌸 creator and maintainer of [**lumi**](https://github.com/nathievzm/lumi), a lightning-fast and interactive cli for media optimization (and a modular LuaLaTeX [**resume**](https://github.com/nathievzm/resume) design system!).
+- 🌸 creator and maintainer of [**lumi**](https://github.com/nathievzm/lumi), a lightning-fast and interactive cli for media optimization (and a modular lualatex [**resume**](https://github.com/nathievzm/resume) design system!).
 - 🎨 i have a massive crush on **design systems & ui/ux**! i love crafting reusable web components (**lit**, **angular**), styling pixel-perfect interfaces, and turning design tokens into cohesive multi-app themes.
 - 📐 huge fan of mapping out complex architectures and workflows using **uml**, **erd**, **mermaid**, and **diagrams.net** — plus automating devex with **ci/cd** & **ai/mcp** tooling.
 - 🌱 currently expanding my knowledge and toolkit by diving deeper into **design system architecture**, **docker**, **kotlin**, **nestjs**, and **fastapi**!

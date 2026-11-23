@@ -18,10 +18,10 @@ body:
       label: "🔄 steps to reproduce"
       description: "steps to reproduce the behavior"
       placeholder: |
-        1. Go to '...'
-        2. Run command '...'
-        3. Scroll down to '...'
-        4. See error
+        1. go to '...'
+        2. run command '...'
+        3. scroll down to '...'
+        4. see error
     validations:
       required: true
 
@@ -60,7 +60,7 @@ body:
       description: "specify the version of the runtime or language you are using (e.g., bun 1.0.0, node 20, python 3.11)"
       placeholder: "e.g., bun 1.0.0"
     validations:
-      required: true
+      required: false
 
   - type: "input"
     id: "project-version"
@@ -69,13 +69,13 @@ body:
       description: "specify the version of the project you are using (e.g., 1.0.0)"
       placeholder: "1.0.0"
     validations:
-      required: true
+      required: false
 
   - type: "textarea"
     id: "additional-context"
     attributes:
       label: "➕ additional context"
-      description: "add any other context about the problem here!"
+      description: "add any other context about the problem here"
 
   - type: "checkboxes"
     id: "code-of-conduct"
